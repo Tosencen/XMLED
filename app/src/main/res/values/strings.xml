@@ -1,4 +1,106 @@
-<?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">XMLED</string>
+
+    <!-- 主界面 -->
+    <string name="preview_area">预览区域</string>
+    <string name="text_content">文本内容</string>
+    <string name="text_placeholder">输入显示内容，支持 Emoji</string>
+    <string name="quick_insert">快速插入</string>
+    <string name="fullscreen_preview">全屏预览</string>
+    <string name="theme">主题</string>
+    <string name="settings">设置</string>
+    <string name="back">返回</string>
+
+    <!-- 设置 -->
+    <string name="settings_title">设置</string>
+    <string name="scroll_settings">滚动设置</string>
+    <string name="scroll_direction">滚动方向</string>
+    <string name="scroll_left">左滚</string>
+    <string name="scroll_right">右滚</string>
+    <string name="scroll_stop">居中</string>
+    <string name="scroll_speed">滚动速度</string>
+    <string name="blink">闪烁</string>
+    <string name="blink_frequency">闪烁频率</string>
+    <string name="font_settings">字体设置</string>
+    <string name="font_size">字体大小</string>
+    <string name="decrease_font">减小字号</string>
+    <string name="increase_font">增大字号</string>
+    <string name="color_settings">颜色设置</string>
+    <string name="text_color">文字颜色</string>
+    <string name="background_color">背景颜色</string>
+    <string name="show_emoji_shortcuts">快速插入表情</string>
+    <string name="led_preview">LED 预览</string>
+
+    <!-- 轮播 -->
+    <string name="rotation_settings">字幕轮播</string>
+    <string name="rotation_enable">自动轮播</string>
+    <string name="rotation_interval">轮播间隔</string>
+    <string name="subtitle_queue">字幕队列</string>
+    <string name="subtitle_queue_hint">每行一条字幕，按顺序循环播放</string>
+    <string name="queue_count">共 %1$d 条</string>
+
+    <!-- 显示效果 -->
+    <string name="display_settings">显示效果</string>
+    <string name="brightness">亮度</string>
+    <string name="dot_spacing">点阵密度</string>
+    <string name="dot_spacing_value">%1$.1f</string>
+    <string name="mirror_horizontal">水平镜像</string>
+    <string name="mirror_vertical">垂直镜像</string>
+
+    <!-- 导入导出 -->
+    <string name="import_export">导入 / 导出</string>
+    <string name="export_config">导出配置</string>
+    <string name="import_config">导入配置</string>
+    <string name="export_success">配置已导出</string>
+    <string name="export_failed">导出失败：%1$s</string>
+    <string name="import_success">配置已导入</string>
+    <string name="import_failed">导入失败：%1$s</string>
+
+    <!-- 格式化 -->
+    <string name="seconds_value">%1$.0f 秒</string>
+    <string name="percent_value">%1$d%%</string>
+    <string name="version_info">版本 %1$s</string>
+    <string name="github">GitHub</string>
+    <string name="check_update">检查更新</string>
+    <string name="update_found">发现新版本 v%1$s，正在下载…</string>
+    <string name="update_latest">当前已是最新版本</string>
+    <string name="update_check_failed">检查失败：%1$s</string>
+    <string name="update_download_failed">下载失败：%1$s</string>
+    <string name="update_need_permission">已发现新版本。请在系统设置中允许安装未知应用，然后重新检查更新</string>
+
+    <!-- 主题 -->
+    <string name="theme_title">主题与色彩</string>
+    <string name="theme_settings">主题设置</string>
+    <string name="contrast_level_hint">提升文字与背景的对比度，高对比度下使用纯黑白表面</string>
+    <string name="appearance">外观</string>
+    <string name="light">浅色</string>
+    <string name="dark">深色</string>
+    <string name="follow_system">跟随系统</string>
+    <string name="theme_color">主题颜色</string>
+    <string name="dynamic_color">动态颜色</string>
+    <string name="contrast_level">对比度级别</string>
+    <string name="dynamic_color_hint">开启动态颜色后，主题色与对比度由系统壁纸决定</string>
+
+    <!-- 种子色名称 -->
+    <string name="seed_green">绿色</string>
+    <string name="seed_blue">蓝色</string>
+    <string name="seed_orange">橙色</string>
+    <string name="seed_red">红色</string>
+    <string name="seed_purple">紫色</string>
+    <string name="seed_teal">青色</string>
+    <string name="seed_indigo">靛蓝</string>
+    <string name="seed_brown">棕色</string>
+    <string name="seed_jade">翠绿</string>
+    <string name="seed_magenta">紫红</string>
+    <string name="seed_sky">天蓝</string>
+    <string name="seed_gold">金色</string>
+
+    <!-- 格式化与无障碍 -->
+    <string name="speed_value">%1$.1fx</string>
+    <string name="frequency_value">%1$.1fHz</string>
+    <string name="font_size_value">%1$dsp</string>
+    <string name="insert_emoji">插入 %1$s</string>
+    <string name="select_theme_color">主题颜色：%1$s</string>
+    <string name="select_text_color">选择文字颜色</string>
+    <string name="select_background_color">选择背景颜色</string>
 </resources>

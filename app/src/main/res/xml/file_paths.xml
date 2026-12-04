@@ -1,8 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <paths>
-    <external-path
-        name="external_files"
-        path="." />
+    <!-- 仅暴露应用自身的缓存目录（用于安装更新 APK），不再开放整个外部存储 -->
     <cache-path
         name="cache"
         path="." />

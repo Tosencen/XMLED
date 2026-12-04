@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <style name="Theme.LEDSign" parent="android:Theme.Material.Light.NoActionBar">
-        <item name="android:statusBarColor">@android:color/transparent</item>
-        <item name="android:navigationBarColor">@android:color/transparent</item>
+    <!-- Compose 负责实际配色；XML 主题仅提供启动窗口的基线样式 -->
+    <style name="Theme.LEDSign" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@android:color/transparent</item>
     </style>
-    <style name="Theme.LEDSign.Fullscreen" parent="android:Theme.Material.Light.NoActionBar">
+
+    <style name="Theme.LEDSign.Fullscreen" parent="Theme.LEDSign">
         <item name="android:windowFullscreen">true</item>
-        <item name="android:windowNoTitle">true</item>
         <item name="android:windowBackground">@android:color/black</item>
     </style>
 </resources>

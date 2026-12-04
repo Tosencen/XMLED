@@ -1,123 +1,70 @@
 package com.led.sign.ui.theme
 
+import androidx.annotation.StringRes
 import androidx.compose.ui.graphics.Color
+import com.led.sign.R
 
-// ===== Material Design 3 颜色系统 =====
+/**
+ * 应用内可选的 MD3 种子色（seed color），取自 Material 官方 tonal palette 标准色。
+ * 名称统一走字符串资源，便于无障碍朗读与后续国际化。
+ */
+data class SeedColor(
+    val color: Color,
+    @StringRes val nameRes: Int,
+)
 
-// 主色 (Light)
-val PrimaryLight = Color(0xFF006D3E)
-val OnPrimaryLight = Color(0xFFFFFFFF)
-val PrimaryContainerLight = Color(0xFF9DF6B9)
-val OnPrimaryContainerLight = Color(0xFF002110)
+val SeedColors = listOf(
+    SeedColor(Color(0xFF006D3E), R.string.seed_green),
+    SeedColor(Color(0xFF0061A4), R.string.seed_blue),
+    SeedColor(Color(0xFF904D00), R.string.seed_orange),
+    SeedColor(Color(0xFFBA1A1A), R.string.seed_red),
+    SeedColor(Color(0xFF6750A4), R.string.seed_purple),
+    SeedColor(Color(0xFF006A6A), R.string.seed_teal),
+    SeedColor(Color(0xFF3F5AA9), R.string.seed_indigo),
+    SeedColor(Color(0xFF8C4D1A), R.string.seed_brown),
+    SeedColor(Color(0xFF386A20), R.string.seed_jade),
+    SeedColor(Color(0xFF8B4586), R.string.seed_magenta),
+    SeedColor(Color(0xFF006590), R.string.seed_sky),
+    SeedColor(Color(0xFF7D5700), R.string.seed_gold),
+)
 
-// 主色 (Dark)
-val PrimaryDark = Color(0xFF81D99A)
-val OnPrimaryDark = Color(0xFF00391E)
-val PrimaryContainerDark = Color(0xFF00522C)
-val OnPrimaryContainerDark = Color(0xFF9DF6B9)
+/** 取种子色对应的名称资源 id */
+fun seedNameRes(color: Color): Int =
+    SeedColors.firstOrNull { it.color == color }?.nameRes ?: R.string.seed_green
 
-// 次色 (Light)
-val SecondaryLight = Color(0xFF506352)
-val OnSecondaryLight = Color(0xFFFFFFFF)
-val SecondaryContainerLight = Color(0xFFD3E8D2)
-val OnSecondaryContainerLight = Color(0xFF0E1F12)
-
-// 次色 (Dark)
-val SecondaryDark = Color(0xFFB7CCB6)
-val OnSecondaryDark = Color(0xFF233426)
-val SecondaryContainerDark = Color(0xFF394B3B)
-val OnSecondaryContainerDark = Color(0xFFD3E8D2)
-
-// 第三色 (Light)
-val TertiaryLight = Color(0xFF3A656E)
-val OnTertiaryLight = Color(0xFFFFFFFF)
-val TertiaryContainerLight = Color(0xFFBDEAF5)
-val OnTertiaryContainerLight = Color(0xFF001F26)
-
-// 第三色 (Dark)
-val TertiaryDark = Color(0xFFA2CED8)
-val OnTertiaryDark = Color(0xFF01363F)
-val TertiaryContainerDark = Color(0xFF204D56)
-val OnTertiaryContainerDark = Color(0xFFBDEAF5)
-
-// 错误色 (Light)
-val ErrorLight = Color(0xFFBA1A1A)
-val OnErrorLight = Color(0xFFFFFFFF)
-val ErrorContainerLight = Color(0xFFFFDAD6)
-val OnErrorContainerLight = Color(0xFF410002)
-
-// 错误色 (Dark)
-val ErrorDark = Color(0xFFFFB4AB)
-val OnErrorDark = Color(0xFF690005)
-val ErrorContainerDark = Color(0xFF93000A)
-val OnErrorContainerDark = Color(0xFFFFDAD6)
-
-// 背景 (Light)
-val BackgroundLight = Color(0xFFF6FBF1)
-val OnBackgroundLight = Color(0xFF191D17)
-val SurfaceLight = Color(0xFFF6FBF1)
-val OnSurfaceLight = Color(0xFF191D17)
-
-// 背景 (Dark)
-val BackgroundDark = Color(0xFF111410)
-val OnBackgroundDark = Color(0xFFE0E3DB)
-val SurfaceDark = Color(0xFF111410)
-val OnSurfaceDark = Color(0xFFE0E3DB)
-
-// 表面变体 (Light)
-val SurfaceVariantLight = Color(0xFFDDE5DA)
-val OnSurfaceVariantLight = Color(0xFF414941)
-val OutlineLight = Color(0xFF717970)
-
-// 表面变体 (Dark)
-val SurfaceVariantDark = Color(0xFF414941)
-val OnSurfaceVariantDark = Color(0xFFC1C9BE)
-val OutlineDark = Color(0xFF8B9389)
-
-// 表面容器 (Light)
-val SurfaceContainerLowestLight = Color(0xFFFFFFFF)
-val SurfaceContainerLowLight = Color(0xFFF0F5EB)
-val SurfaceContainerLight = Color(0xFFEAEFE5)
-val SurfaceContainerHighLight = Color(0xFFE5EADF)
-val SurfaceContainerHighestLight = Color(0xFFDFE4DA)
-
-// 表面容器 (Dark)
-val SurfaceContainerLowestDark = Color(0xFF0B0E0A)
-val SurfaceContainerLowDark = Color(0xFF191D17)
-val SurfaceContainerDark = Color(0xFF1D211B)
-val SurfaceContainerHighDark = Color(0xFF282C25)
-val SurfaceContainerHighestDark = Color(0xFF333730)
-
-// LED 专用色
-val LedGreen = Color(0xFF00FF00)
-val LedDefaultBg = Color(0xFF1A1A2E)
-val LedDefaultText = Color(0xFF00FF00)
-
-// 预设颜色
 val TextColors = listOf(
-    Color(0xFFFF0000), // Red
-    Color(0xFF00FF00), // Green
-    Color(0xFF0000FF), // Blue
-    Color(0xFFFFFF00), // Yellow
-    Color(0xFFFF00FF), // Magenta
-    Color(0xFF00FFFF), // Cyan
-    Color(0xFFFFFFFF), // White
-    Color(0xFFFF8C00), // Orange
-    Color(0xFFFF69B4), // Pink
-    Color(0xFF7B68EE), // Purple
-    Color(0xFF808080)  // Gray
+    Color(0xFFFF0000), Color(0xFF00FF00), Color(0xFF0000FF),
+    Color(0xFFFFFF00), Color(0xFFFF00FF), Color(0xFF00FFFF),
+    Color(0xFFFFFFFF), Color(0xFFFF8C00), Color(0xFFFF69B4),
+    Color(0xFF7B68EE), Color(0xFF808080),
 )
 
 val BgColors = listOf(
-    Color(0xFF000000), // Black
-    Color(0xFF1A1A2E), // Dark Navy
-    Color(0xFF16213E), // Navy
-    Color(0xFF0F3460), // Blue
-    Color(0xFF533483), // Purple
-    Color(0xFFE94560), // Red
-    Color(0xFF2D2D2D), // Dark Gray
-    Color(0xFFF5F5F5), // Light Gray
-    Color(0xFF0D7377), // Teal
-    Color(0xFF14BDAC), // Mint
-    Color(0xFF4A148C)  // Deep Purple
+    Color(0xFF000000), Color(0xFF1A1A2E), Color(0xFF16213E),
+    Color(0xFF0F3460), Color(0xFF533483), Color(0xFFE94560),
+    Color(0xFF2D2D2D), Color(0xFFF5F5F5), Color(0xFF0D7377),
+    Color(0xFF14BDAC), Color(0xFF4A148C),
 )
+
+val LedDefaultText = Color(0xFF00FF00)
+val LedDefaultBg = Color(0xFF1A1A2E)
+
+/** 对比度级别：0 = 标准, 0.5 = 中, 1 = 高 */
+val ContrastLevels = listOf(0f, 0.5f, 1f)
+
+fun contrastLevelLabel(level: Float): String = when (level) {
+    1f -> "高"
+    0.5f -> "中"
+    else -> "标准"
+}
+
+/** 依据 WCAG 相对亮度为色块选择可读前景色 */
+private fun Color.relativeLuminance(): Float {
+    fun channel(c: Float) = if (c <= 0.03928f) c / 12.92f else ((c + 0.055f) / 1.055f).pow(2.4f)
+    return 0.2126f * channel(red) + 0.7152f * channel(green) + 0.0722f * channel(blue)
+}
+
+private fun Float.pow(exponent: Float): Float = Math.pow(this.toDouble(), exponent.toDouble()).toFloat()
+
+/** 返回在当前色块上保证可读的前景色 */
+fun Color.onColor(): Color = if (relativeLuminance() > 0.18f) Color.Black else Color.White
