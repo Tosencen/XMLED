@@ -28,7 +28,7 @@
             android:name=".ui.screens.PreviewActivity"
             android:exported="false"
             android:theme="@style/Theme.LEDSign.Fullscreen"
-            android:screenOrientation="fullUser"
+            android:screenOrientation="sensorLandscape"
             android:windowAnimationStyle="@null" />
 
         <provider
