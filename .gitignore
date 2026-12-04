@@ -10,3 +10,7 @@
 local.properties
 /app/build
 /.workbuddy/
+# 签名密钥库严禁入库（即使误 add 也会被忽略）
+*.jks
+*.keystore
+*.p12
